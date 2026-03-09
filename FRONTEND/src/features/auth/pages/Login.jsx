@@ -1,5 +1,5 @@
-import { Link, useNavigate } from "react-router";
 import "../styles/login.scss";
+import { Link, useNavigate } from "react-router";
 import FormGroup from "../components/formGroup";
 import { useAuth } from "../hooks/useAuth";
 import { useState } from "react";
@@ -17,7 +17,7 @@ const Login = () => {
     const success = await handleLogin({ username, password });
     console.log(success);
     if (success) {
-      navigate("/home");
+      navigate("/");
     }
   }
 

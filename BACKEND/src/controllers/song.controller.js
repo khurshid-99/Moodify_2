@@ -54,7 +54,7 @@ async function songCreateController(req, res) {
 async function getSongController(req, res) {
   const { mood } = req.query;
 
-  const song = await songModle.findOne({
+  const song = await songModle.find({
     mood,
   });
 

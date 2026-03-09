@@ -26,7 +26,7 @@ export default function FaceExpression({ onClick = () => {} }) {
 
 async function handleClick() {
   const result = await detect({ landmarkerRef, videoRef, setExpression });
-  console.log(result); // ← now shows actual value
+  console.log(result); // ← now shows actual value  
   onClick(result);
 }
 

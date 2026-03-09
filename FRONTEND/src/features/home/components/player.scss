@@ -1,60 +1,76 @@
-.player {
-  position: fixed;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  background: #1a1a1a;
-  border-top: 1px solid #333;
-  padding: 12px 24px;
+.player_contanier {
+  width: 100%;
   display: flex;
-  align-items: center;
-  gap: 24px;
-  z-index: 100;
+  justify-content: center;
+
+  color: #463220;
+  margin-top: 1rem;
+}
+
+.player {
+  width: 23rem;
+  background: #f7f7f7;
+  // background: #f16c6c;
+  border-top: 1px solid #333;
   box-shadow: 0 -4px 24px rgba(0, 0, 0, 0.5);
 
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+
+  border-radius: 1rem;
+
+  padding-inline: 2rem;
+  padding-block: 2rem;
+
   /* ── Song Info ── */
-  &__info {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    min-width: 200px;
-    flex: 0 0 auto;
+
+  h1 {
+    text-align: center;
   }
 
-  &__poster {
-    width: 52px;
-    height: 52px;
-    border-radius: 8px;
-    object-fit: cover;
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+  &__info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    img {
+      width: 15rem;
+      text-align: center;
+
+      border-radius: 50% 0% 50% 50%;
+
+      border: 10px solid #c0c0c0;
+    }
   }
 
   &__meta {
     display: flex;
     flex-direction: column;
     gap: 4px;
+    align-items: center;
   }
 
   &__title {
-    font-size: 0.9rem;
-    font-weight: 600;
-    color: #f1f1f1;
+    font-size: 1.5rem;
+    font-weight: 700;
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
-    max-width: 150px;
+    max-width: 15rem;
   }
 
   &__mood {
-    font-size: 0.72rem;
+    font-size: 0.75rem;
     text-transform: capitalize;
     color: #dd4200;
     background: rgba(221, 66, 0, 0.12);
-    padding: 2px 8px;
     border-radius: 20px;
     width: fit-content;
-    font-weight: 500;
+    font-weight: 700;
     letter-spacing: 0.04em;
+
+    padding-inline: 0.5rem;
+    padding-block: 0.2rem;
   }
 
   /* ── Progress ── */
@@ -97,6 +113,7 @@
     border-radius: 4px;
     pointer-events: none;
     transition: width 0.1s linear;
+
   }
 
   &__progress-thumb {
@@ -118,8 +135,17 @@
   &__controls {
     display: flex;
     align-items: center;
+    justify-content: center;
     gap: 8px;
     flex: 0 0 auto;
+
+    // background: red;
+  }
+
+  &__spreed_and_volum{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
   }
 
   &__btn {
@@ -147,6 +173,7 @@
     &--play {
       width: 48px;
       height: 48px;
+      aspect-ratio: 1/1;
       border-radius: 50%;
       background: #dd4200;
       color: #fff;
